@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AIDIALOG — ИИ-курсы для бизнеса, брендов и образовательных центров</title>
+<meta name="description" content="Офлайн и онлайн ИИ-курсы для бизнеса, брендов, школ, академий и образовательных центров: ИИ-видео, сериалы, кино и реклама, vibe-кодинг (FastAPI + React + OpenAPI), БФТ/ТЗ с ИИ для promzakaz.online/ir.">
+<meta name="theme-color" content="#fffdf8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AIDIALOG — ИИ-курсы для бизнеса и образования">
+<meta property="og:description" content="ИИ-видео и кино, vibe-кодинг с архитектурой, БФТ/ТЗ с ИИ. Офлайн и онлайн. Программа под вашу задачу.">
+<meta property="og:locale" content="ru_RU">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" aria-label="AIDIALOG — на главную">
+      <span class="logo__mark" aria-hidden="true">AI</span>
+      <span class="logo__text">aidialog<b>.online</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#about">Преподаватель</a>
+      <a href="#courses">Курсы</a>
+      <a href="#audience">Для кого</a>
+      <a href="#promzakaz">Promzakaz</a>
+      <a href="#process">Как работаем</a>
+      <a href="#faq">Вопросы</a>
+      <a class="btn btn--primary btn--small nav__cta" href="#contact">Обсудить обучение</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true">
+    <i class="blob blob--a"></i><i class="blob blob--b"></i><i class="blob blob--c"></i>
+  </div>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="eyebrow reveal"><span class="dot"></span> ИИ-обучение · офлайн и онлайн · для бизнеса и образования</p>
+      <h1 class="reveal">Научу вашу команду делать с&nbsp;ИИ&nbsp;то, за&nbsp;что раньше платили <span class="grad">студиям и&nbsp;отделам разработки</span></h1>
+      <p class="lead reveal">Практические курсы для компаний, брендов, школ, академий и образовательных центров: ИИ-кино и реклама, vibe-кодинг с&nbsp;архитектурой решений, БФТ/ТЗ с&nbsp;ИИ. Не лекции про «будущее», а&nbsp;рабочий результат на&nbsp;ваших задачах.</p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--primary" href="#contact">Обсудить обучение</a>
+        <a class="btn btn--ghost" href="#courses">Смотреть программы</a>
+      </div>
+      <ul class="hero__facts reveal">
+        <li><b>30+</b><span>лет в IT, медиа и инженерии</span></li>
+        <li><b>4</b><span>направления курсов + по запросу</span></li>
+        <li><b>10K+</b><span>органических просмотров в сутки на моих каналах</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__photo reveal">
+      <div class="photo">
+        <div class="photo__ring">
+          <div class="photo__frame">
+            <img id="portrait" src="i.png" alt="Андрей Леонов — преподаватель ИИ-курсов, AI Systems Architect и AI Producer" width="520" height="620" decoding="async">
+            <div class="photo__fallback" id="portraitFallback" aria-hidden="true">АЛ</div>
+          </div>
+        </div>
+        <span class="chip chip--1">ИИ-кино</span>
+        <span class="chip chip--2">FastAPI + React</span>
+        <span class="chip chip--3">БФТ / ТЗ</span>
+        <div class="photo__card">
+          <strong>Андрей Леонов</strong>
+          <span>AI Systems Architect · AI Producer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>ИИ-видео</span><i>✦</i><span>ИИ-сериалы</span><i>✦</i><span>ИИ-кино</span><i>✦</i><span>ИИ-реклама</span><i>✦</i><span>Vibe-кодинг</span><i>✦</i><span>OpenAPI</span><i>✦</i><span>FastAPI</span><i>✦</i><span>React</span><i>✦</i><span>БФТ и ТЗ с ИИ</span><i>✦</i>
+    <span>ИИ-видео</span><i>✦</i><span>ИИ-сериалы</span><i>✦</i><span>ИИ-кино</span><i>✦</i><span>ИИ-реклама</span><i>✦</i><span>Vibe-кодинг</span><i>✦</i><span>OpenAPI</span><i>✦</i><span>FastAPI</span><i>✦</i><span>React</span><i>✦</i><span>БФТ и ТЗ с ИИ</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section section--lav" id="about">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Кто ведёт</p>
+      <h2>Преподаёт практик, который сам строит такие системы</h2>
+      <p class="sub">Я не пересказываю чужие кейсы. Мои клиентские проекты, собственные ИИ-продукты и ИИ-каналы — это материал для занятий.</p>
+    </div>
+
+    <div class="about">
+      <div class="about__main reveal">
+        <h3>Андрей Леонов</h3>
+        <p class="about__role">AI Systems Architect · Full-stack · AI Producer</p>
+        <p>Больше 30 лет создаю цифровые системы — от телевизионной графики и раннего компьютерного зрения в 1990-х до промышленных ИИ-платформ сегодня. Сейчас использую ИИ-агентов (Claude Code, Codex) как производственный инструмент и учу этому других: от бизнес-проблемы и архитектуры до работающего прототипа.</p>
+        <p>Отдельная линия — ИИ-кино и реклама: собственные мини-сериалы и YouTube-форматы, система автоматического видеопроизводства VideoBoost и книги по ИИ-видео.</p>
+        <div class="formula">
+          <span>Бизнес-проблема</span><i>→</i><span>Архитектура</span><i>→</i><span>ИИ-агенты</span><i>→</i><span>Прототип</span><i>→</i><span>Результат</span>
+        </div>
+      </div>
+
+      <ol class="timeline reveal">
+        <li><b>1990-е</b><span>Телевидение, 2D/3D-графика, анимация. Диплом — распознавание изображений и номеров авто на нейросетях.</span></li>
+        <li><b>2000-е</b><span>Ритейл, банки, удостоверяющие центры, логистика, корпоративные интеграции.</span></li>
+        <li><b>2010-е</b><span>Образование, госпроекты, финтех, запуск оператора фискальных данных.</span></li>
+        <li><b>2020-е</b><span>Нефтегаз, промышленность, ИИ, Computer Vision, документы. Платформы 3DGPT, CodeBoost, VideoBoost.</span></li>
+        <li class="is-now"><b>2026</b><span>ИИ-агенты — новая производственная среда. Учу команды работать в ней.</span></li>
+      </ol>
+    </div>
+
+    <div class="proof">
+      <article class="proof__card reveal"><span class="proof__n">Газпром</span><p>Распознавание и классификация миллионов файлов проектной документации, роботизация ручных операций.</p></article>
+      <article class="proof__card reveal"><span class="proof__n">Фарма</span><p>Сервисы холодовой логистики. В отдельных кейсах — до 6× ниже расходы на разработку и до 10× быстрее ввод заявок.</p></article>
+      <article class="proof__card reveal"><span class="proof__n">3DGPT</span><p>ИИ/CV-инструменты для чертежей и 3D-моделей. Создан патент (Роспатент).</p></article>
+      <article class="proof__card reveal"><span class="proof__n">Хакатон</span><p>Победа в хакатоне с проектом по контролю документов по ГОСТ.</p></article>
+    </div>
+
+    <div class="media reveal">
+      <h3>Книги и каналы</h3>
+      <div class="links">
+        <a href="https://www.litres.ru/book/raznoe/minimax-h3-promty-dlia-video-ii-74387434/" target="_blank" rel="noopener">Книга: MiniMax H3 — промты для видео ИИ</a>
+        <a href="https://www.litres.ru/74461887/" target="_blank" rel="noopener">Книга: ИИ-агенты</a>
+        <a href="https://www.litres.ru/book/raznoe/10x-kto-vladeet-budushchim-74327897" target="_blank" rel="noopener">Книга: 10x. Кто владеет будущим?</a>
+        <a href="https://www.litres.ru/author/andrey-leonov-34028902/" target="_blank" rel="noopener">Все книги на ЛитРес</a>
+        <a href="https://www.youtube.com/@aidialogru" target="_blank" rel="noopener">YouTube @aidialogru</a>
+        <a href="https://rutube.ru/channel/76003443" target="_blank" rel="noopener">Rutube</a>
+        <a href="https://t.me/aidialognews" target="_blank" rel="noopener">Telegram-канал</a>
+        <a href="https://github.com/AndreyLeonov80/about" target="_blank" rel="noopener">GitHub: опыт и проекты</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COURSES ============ -->
+<section class="section" id="courses">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Программы</p>
+      <h2>Четыре направления. Любое — под ваш уровень и задачу</h2>
+      <p class="sub">Форматы: офлайн на вашей площадке, онлайн или гибрид. Группы, команды, классы, корпоративные потоки.</p>
+    </div>
+
+    <div class="courses">
+
+      <article class="course course--1 reveal">
+        <div class="course__top">
+          <span class="course__num">01</span>
+          <span class="tag">Медиа · Маркетинг · Edtech</span>
+        </div>
+        <h3>ИИ-видео, сериалы, кино и реклама</h3>
+        <p>От идеи до готового ролика или мини-сериала. Учимся собирать героев, сцены, голос и монтаж с помощью ИИ — и делать рекламные видео пачками под метрики.</p>
+        <ul class="ticks">
+          <li>Мини-сериал или трейлер бренда на выходе</li>
+          <li>Серия коротких вирусных видео, тест и масштабирование лучших</li>
+          <li>Единый стиль, персонажи и озвучка без студии</li>
+        </ul>
+        <details class="program">
+          <summary>Программа курса</summary>
+          <ol>
+            <li><b>Идея и сценарий.</b> Драматургия короткой формы, вертикальный мини-сериал, сценарий под задачу бренда.</li>
+            <li><b>Визуальная разработка.</b> Персонажи, стиль, референсы, раскадровка.</li>
+            <li><b>Генерация видео.</b> Современные ИИ-видеомодели (в том числе MiniMax H3), промты, ComfyUI-конвейеры, консистентность героев.</li>
+            <li><b>Звук и речь.</b> Озвучка, липсинк, музыка, шум.</li>
+            <li><b>Монтаж и упаковка.</b> Сборка серий, форматы под YouTube, Rutube, VK, Telegram.</li>
+            <li><b>ИИ-реклама как конвейер.</b> 20–30 вариантов под продукт, запуск в тест, разбор метрик, доработка лучших.</li>
+            <li><b>Дистрибуция и монетизация.</b> Каналы, площадки, упаковка IP для продажи.</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="course course--2 reveal">
+        <div class="course__top">
+          <span class="course__num">02</span>
+          <span class="tag">IT · Продуктовые команды</span>
+        </div>
+        <h3>ИИ vibe-кодинг с архитектурой решений</h3>
+        <p>Не «сгенерировать код и надеяться», а спроектировать систему: контракты API в OpenAPI YAML, backend на Python FastAPI и React-frontend к этому API — с ИИ-агентами на каждом шаге.</p>
+        <ul class="ticks">
+          <li>Работающий сервис: backend + frontend + контракт</li>
+          <li>Архитектурное мышление, а не набор промтов</li>
+          <li>Тесты, документация, Docker, CI/CD</li>
+        </ul>
+        <details class="program">
+          <summary>Программа курса</summary>
+          <ol>
+            <li><b>Бизнес-задача → архитектура.</b> Требования, границы системы, схема сервисов и данных.</li>
+            <li><b>Контракты first.</b> OpenAPI YAML: ресурсы, схемы, ошибки, версионирование.</li>
+            <li><b>Backend на FastAPI.</b> Модели, валидация, роутеры, БД, фоновые задачи — с Claude Code и Codex.</li>
+            <li><b>React-frontend для API.</b> Генерация клиента из контракта, экраны, состояние, формы.</li>
+            <li><b>Качество.</b> Автотесты, ревью ИИ-кода, безопасность, наблюдаемость.</li>
+            <li><b>Запуск.</b> Docker, CI/CD, деплой, ИИ-документация и передача команде.</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="course course--3 reveal">
+        <div class="course__top">
+          <span class="course__num">03</span>
+          <span class="tag">Инжиниринг · Инвестиции · Prefab</span>
+        </div>
+        <h3>БФТ и ТЗ с ИИ для promzakaz.online/ir</h3>
+        <p>Как превратить «хочу такой бизнес-объект» в точные БФТ, ТЗ, смету и чек-листы контроля. Учимся на реальной платформе promzakaz.online/ir — от описания результата до сделки.</p>
+        <ul class="ticks">
+          <li>БФТ (что делает объект) и ТЗ (из чего и как построен)</li>
+          <li>DSL-документ как единый источник истины</li>
+          <li>Готовое ТЗ — до 25% скидки от заводов</li>
+        </ul>
+        <details class="program">
+          <summary>Программа курса</summary>
+          <ol>
+            <li><b>Язык результата.</b> Как собрать «хотелки» клиента и перевести их в требования инженеров.</li>
+            <li><b>БФТ и ТЗ с ИИ.</b> Структура, нормативная база, проверка по ГОСТ и ФЗ.</li>
+            <li><b>DSL-документ.</b> Пять блоков: мета-данные, профиль бизнеса, площадка, инженерия, финансовые ограничения.</li>
+            <li><b>Из ТЗ в экономику.</b> Смета, unit-экономика, ROI, график, ограничения бюджета.</li>
+            <li><b>Контроль исполнения.</b> Чек-листы с фото- и видеоверификацией, ОТК, этапы приёмки.</li>
+            <li><b>Сделка и роли.</b> Статусы, пересогласование, взгляд клиента и менеджера.</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="course course--4 reveal">
+        <div class="course__top">
+          <span class="course__num">04</span>
+          <span class="tag">Под запрос</span>
+        </div>
+        <h3>Другие ИИ-курсы по запросу клиентов</h3>
+        <p>Расскажите, что нужно вашей команде или ученикам, — соберу программу под задачу, уровень и сроки.</p>
+        <ul class="ticks">
+          <li>ИИ-агенты и ассистенты для отделов</li>
+          <li>RAG и ответы по внутренним документам</li>
+          <li>Документы, OCR и Computer Vision</li>
+          <li>ИИ в маркетинге, образовании, продажах</li>
+        </ul>
+        <a class="btn btn--primary btn--block" href="#contact">Заказать свою программу</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUDIENCE ============ -->
+<section class="section section--peach" id="audience">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Для кого</p>
+      <h2>Учу тех, кому нужен результат, а не сертификат ради сертификата</h2>
+    </div>
+    <div class="aud">
+      <article class="aud__card reveal">
+        <span class="aud__ic aud__ic--1" aria-hidden="true">01</span>
+        <h3>Бизнес и бренды</h3>
+        <p>Маркетинг, продажи, производство. ИИ-реклама, сериал о бренде, автоматизация рутины, внутренние ИИ-инструменты.</p>
+      </article>
+      <article class="aud__card reveal">
+        <span class="aud__ic aud__ic--2" aria-hidden="true">02</span>
+        <h3>Государство и корпорации</h3>
+        <p>Работа с документами, ТЗ по ГОСТ и ФЗ, корпоративные ИИ-ассистенты. Обсуждаем закрытый контур и требования безопасности.</p>
+      </article>
+      <article class="aud__card reveal">
+        <span class="aud__ic aud__ic--3" aria-hidden="true">03</span>
+        <h3>Школы, академии, образовательные центры</h3>
+        <p>Программы для учеников и педагогов, ИИ-кино как проектное обучение, дополнительное образование и ИТ-направления.</p>
+      </article>
+      <article class="aud__card reveal">
+        <span class="aud__ic aud__ic--4" aria-hidden="true">04</span>
+        <h3>Партнёры</h3>
+        <p>Совместные программы, ко-брендинг, запуск курсов на вашей площадке, интеграция с вашими продуктами и сервисами.</p>
+      </article>
+    </div>
+
+    <div class="formats reveal">
+      <div><b>Офлайн</b><span>у вас, в классе или на производстве</span></div>
+      <div><b>Онлайн</b><span>живые занятия и записи</span></div>
+      <div><b>Гибрид</b><span>интенсив очно + сопровождение онлайн</span></div>
+      <div><b>Остаётся у вас</b><span>материалы, шаблоны, промты и пайплайны</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROMZAKAZ ============ -->
+<section class="section" id="promzakaz">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Живой пример для курса 03</p>
+      <h2>promzakaz.online/ir: бизнес, который собран на заводе и продаётся готовым</h2>
+      <p class="sub">Платформа превращает физический prefab-объект в цифровой двойник со сквозной экономикой и контролем исполнения. Вы описываете результат — система ведёт его от лида до передачи работающего бизнеса.</p>
+    </div>
+
+    <div class="pz">
+      <div class="pz__left reveal">
+        <div class="layers">
+          <div class="layer layer--1"><b>Слой 1 · Жизненный цикл</b><span>Digital Twin от концепта и BIM до эксплуатации, геоаналитика, prefab-модули</span></div>
+          <div class="layer layer--2"><b>Слой 2 · Экономика</b><span>Unit-экономика, ROI, LTV, IRR и автоконтроль отклонений от сметы</span></div>
+          <div class="layer layer--3"><b>Слой 3 · Интеграции</b><span>Логистика, маркетплейсы, реклама и лиды, юридический блок</span></div>
+        </div>
+        <div class="stats">
+          <div><b>17</b><span>статусов сделки</span></div>
+          <div><b>4</b><span>типа инвестобъектов</span></div>
+          <div><b>5</b><span>блоков DSL</span></div>
+          <div><b>7</b><span>ролей в сделке</span></div>
+          <div><b>20–30%</b><span>целевая маржа хаба</span></div>
+          <div><b>до 25%</b><span>скидка за готовое ТЗ</span></div>
+        </div>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="https://promzakaz.online/ir" target="_blank" rel="noopener">Открыть promzakaz.online/ir</a>
+          <a class="btn btn--ghost" href="https://promzakaz.online" target="_blank" rel="noopener">promzakaz.online</a>
+        </div>
+      </div>
+
+      <div class="pz__right reveal">
+        <div class="code" role="img" aria-label="Пример DSL-документа объекта">
+          <div class="code__bar"><i></i><i></i><i></i><span>object.dsl</span></div>
+<pre><code><span class="c-c"># единый источник истины проекта</span>
+<span class="c-k">object</span>:
+  <span class="c-k">type</span>: <span class="c-s">smart_retail_box</span>
+<span class="c-k">site</span>:
+  <span class="c-k">site_dimensions</span>: [ ... ]
+  <span class="c-k">zones</span>: [ ... ]
+<span class="c-k">infrastructure</span>:
+  <span class="c-k">power</span>: <span class="c-s">limit</span>
+<span class="c-k">finance</span>:
+  <span class="c-k">max_budget</span>: ...
+  <span class="c-k">target_roi</span>: ...
+  <span class="c-k">on_violation</span>: <span class="c-s">block_spec</span></code></pre>
+        </div>
+        <ul class="outs">
+          <li><b>Digital Twin</b><span>параметрическая 3D-модель</span></li>
+          <li><b>Unit-экономика</b><span>«проект реализуем»</span></li>
+          <li><b>Контроль</b><span>чек-лист с фото и видео</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="segments reveal">
+      <h3>Четыре сегмента prefab-бизнеса, на которых разбираем ТЗ</h3>
+      <div class="seg">
+        <span>Стрит-ритейл <small>Smart Retail Box</small></span>
+        <span>КФХ <small>модульные агрообъекты</small></span>
+        <span>Мастерские <small>столярные, токарные, ремесленные</small></span>
+        <span>Light Industrial Box <small>лёгкое производство и склады</small></span>
+      </div>
+    </div>
+    <p class="note">Показатели и значения в примерах на странице promzakaz.online/ir иллюстративные и не являются публичной офертой.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section section--mint" id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Сервисы для бизнеса</p>
+      <h2>Не только учу — ещё и делаю. Сервисы, на которых вы увидите результат</h2>
+    </div>
+    <div class="svc">
+      <article class="svc__card reveal">
+        <span class="svc__tag">Бренд-контент</span>
+        <h3>Brandserial</h3>
+        <p>Сериал о вашем бренде: характер, ценности и герои в коротких эпизодах, которые смотрят до конца. Первая серия — демо бесплатно: пришлите ссылку на сайт или информацию о бренде.</p>
+        <div class="svc__links">
+          <a class="btn btn--primary btn--small" href="https://brandserial.online" target="_blank" rel="noopener">brandserial.online</a>
+          <a class="btn btn--ghost btn--small" href="http://brandserial.ru" target="_blank" rel="noopener">brandserial.ru</a>
+        </div>
+        <a class="svc__mail" href="mailto:brandserial.ru@gmail.com">brandserial.ru@gmail.com</a>
+      </article>
+      <article class="svc__card reveal">
+        <span class="svc__tag">Промышленность · Продажи · Капитал</span>
+        <h3>Promzakaz.online</h3>
+        <p>Industrial business platform: соединяет производственные задачи, коммерческие возможности и инвестиционные потоки — Производство, Продажи и Investflow CORE.</p>
+        <div class="svc__links">
+          <a class="btn btn--primary btn--small" href="https://promzakaz.online" target="_blank" rel="noopener">promzakaz.online</a>
+        </div>
+        <a class="svc__mail" href="mailto:promzakaz.online@gmail.com">promzakaz.online@gmail.com</a>
+      </article>
+      <article class="svc__card reveal">
+        <span class="svc__tag">Инвесторская презентация</span>
+        <h3>promzakaz.online/ir</h3>
+        <p>Инвестиции в prefab-бизнес под ключ: цифровой двойник инвестобъекта, сквозная экономика и инжиниринговый хаб. Тот самый материал, на котором строится курс 03.</p>
+        <div class="svc__links">
+          <a class="btn btn--primary btn--small" href="https://promzakaz.online/ir" target="_blank" rel="noopener">Открыть презентацию</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Как работаем</p>
+      <h2>От короткого брифа до команды, которая работает сама</h2>
+      <p class="sub">Стоимость считаем индивидуально после брифа и предпроектного обследования — это точный объём, сроки и смета без скрытых расходов.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span>1</span><h3>Бриф и диагностика</h3><p>Созвон: ваша задача, уровень команды, формат и сроки.</p></li>
+      <li class="reveal"><span>2</span><h3>Программа под вас</h3><p>Собираю модули из направлений или создаю новый курс под запрос.</p></li>
+      <li class="reveal"><span>3</span><h3>Практика на ваших задачах</h3><p>Занятия строятся на ваших материалах, продуктах и реальных кейсах.</p></li>
+      <li class="reveal"><span>4</span><h3>Результат на руках</h3><p>Ролики, сервис, документы — и материалы, шаблоны и промты остаются у вас.</p></li>
+      <li class="reveal"><span>5</span><h3>Сопровождение</h3><p>Разбор вопросов, доработка, следующий уровень программы.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--lav" id="faq">
+  <div class="wrap wrap--narrow">
+    <div class="head reveal">
+      <p class="kicker">Частые вопросы</p>
+      <h2>Коротко о главном</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Нужна ли подготовка участникам?</summary>
+        <p>Нет. Программа подстраивается под уровень: от новичков и педагогов до технических команд. На брифе уточняем, с чего начинать.</p>
+      </details>
+      <details>
+        <summary>Сколько стоит обучение?</summary>
+        <p>Стоимость рассчитывается индивидуально после брифа и предпроектного обследования: так определяются объём работ, ресурсы и сроки, и смета получается обоснованной.</p>
+      </details>
+      <details>
+        <summary>Можно ли провести обучение у нас на площадке?</summary>
+        <p>Да. Формат — офлайн у вас, онлайн или гибрид. Для школ, академий и центров можно собрать программу под сетку занятий.</p>
+      </details>
+      <details>
+        <summary>Работаете с государственными и корпоративными заказчиками?</summary>
+        <p>Да, в том числе обсуждаем закрытый контур без облака и требования безопасности. Формат и состав документов согласуем на брифе.</p>
+      </details>
+      <details>
+        <summary>Нужного курса в списке нет. Что делать?</summary>
+        <p>Опишите задачу — соберу программу по запросу: ИИ-агенты, RAG по документам, Computer Vision, ИИ в маркетинге и образовании и другое.</p>
+      </details>
+      <details>
+        <summary>Можно заказать не обучение, а готовый результат?</summary>
+        <p>Можно. Делаю ИИ-видео, рекламные серии и сериалы для брендов (Brandserial), а также проектирую и внедряю ИИ-системы под задачу.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="contact__box">
+      <div class="contact__left reveal">
+        <p class="kicker kicker--light">Контакты</p>
+        <h2>Расскажите задачу — предложу программу и формат</h2>
+        <p class="contact__lead">Достаточно пары строк: кого учим, чему и когда. Отвечаю предметно и без лишней воды.</p>
+        <ul class="cl">
+          <li><span>Email</span><a href="mailto:a@aidialog.online">a@aidialog.online</a></li>
+          <li><span>Email</span><a href="mailto:aidialog@mail.ru">aidialog@mail.ru</a></li>
+          <li><span>MAX</span><a href="https://max.ru/u/f9LHodD0cOJQGQ8U8wwW0rwo38QQ9WFhHDfFQjm07frYxO7sUmr5S7SZPMM" target="_blank" rel="noopener">Написать в MAX</a></li>
+          <li><span>WhatsApp</span><button class="copy" type="button" data-copy="@aidialog.online" aria-label="Скопировать имя WhatsApp @aidialog.online">@aidialog.online <em>скопировать</em></button></li>
+          <li><span>Telegram</span><a href="https://t.me/aidialog" target="_blank" rel="noopener">t.me/aidialog</a></li>
+        </ul>
+      </div>
+
+      <form class="form reveal" id="leadForm" novalidate>
+        <div class="field">
+          <label for="f-name">Ваше имя</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
+        </div>
+        <div class="field">
+          <label for="f-org">Организация</label>
+          <input id="f-org" name="org" type="text" autocomplete="organization" placeholder="Компания, школа, академия, центр">
+        </div>
+        <div class="field">
+          <label for="f-type">Кто вы</label>
+          <select id="f-type" name="type">
+            <option>Бизнес / бренд</option>
+            <option>Государственная организация</option>
+            <option>Школа / академия / образовательный центр</option>
+            <option>Партнёр / интегратор</option>
+            <option>Другое</option>
+          </select>
+        </div>
+        <fieldset class="field checks">
+          <legend>Что интересует</legend>
+          <label><input type="checkbox" name="topic" value="ИИ-видео, сериалы, кино, реклама"><span>ИИ-видео, сериалы, кино, реклама</span></label>
+          <label><input type="checkbox" name="topic" value="ИИ vibe-кодинг: backend + OpenAPI + React"><span>Vibe-кодинг: FastAPI + OpenAPI + React</span></label>
+          <label><input type="checkbox" name="topic" value="БФТ/ТЗ с ИИ для promzakaz.online/ir"><span>БФТ/ТЗ с ИИ (promzakaz.online/ir)</span></label>
+          <label><input type="checkbox" name="topic" value="Другой курс по запросу"><span>Другой курс по запросу</span></label>
+        </fieldset>
+        <div class="field">
+          <label for="f-msg">Задача и пожелания</label>
+          <textarea id="f-msg" name="msg" rows="4" placeholder="Кого учим, формат (офлайн / онлайн), сроки"></textarea>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit">Отправить запрос</button>
+        <p class="form__hint" id="formHint" role="status">Откроется ваша почтовая программа с готовым письмом на a@aidialog.online. Если не открылась — напишите нам в мессенджер.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <a class="logo" href="#top"><span class="logo__mark" aria-hidden="true">AI</span><span class="logo__text">aidialog<b>.online</b></span></a>
+      <p>ИИ-курсы для бизнеса, брендов и образовательных организаций.</p>
+    </div>
+    <div class="footer__links">
+      <a href="https://promzakaz.online/ir" target="_blank" rel="noopener">promzakaz.online/ir</a>
+      <a href="https://promzakaz.online" target="_blank" rel="noopener">promzakaz.online</a>
+      <a href="https://brandserial.online" target="_blank" rel="noopener">brandserial.online</a>
+      <a href="https://github.com/AndreyLeonov80/about" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="footer__links">
+      <a href="mailto:a@aidialog.online">a@aidialog.online</a>
+      <a href="mailto:aidialog@mail.ru">aidialog@mail.ru</a>
+      <a href="https://t.me/aidialog" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://max.ru/u/f9LHodD0cOJQGQ8U8wwW0rwo38QQ9WFhHDfFQjm07frYxO7sUmr5S7SZPMM" target="_blank" rel="noopener">MAX</a>
+    </div>
+  </div>
+  <div class="wrap footer__copy">© <span id="year">2026</span> aidialog.online · Андрей Леонов. Информация на сайте носит ознакомительный характер. Финальная стоимость и условия закрепляются в договоре/при оплате.</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="index.js" defer></script>
+</body>
+</html>
